@@ -13,6 +13,8 @@ Features
 >Calculates the total sum of all elements.
 >Calculates the average of the elements.
 >Displays the list, sum, and average.
+
+
 Source Code:Python
 >n = int(input("Enter no. of element in list: "))
 >list = []
